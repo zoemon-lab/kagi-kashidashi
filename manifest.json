@@ -1,0 +1,27 @@
+{
+  "name": "カギカシダシ｜特別教室の鍵の貸し出し記録",
+  "short_name": "カギカシダシ",
+  "description": "鍵：部屋の名前・番号・本数（合鍵）・色・グループ（1階・2階・別棟など）・生徒に貸してよいか。借りる：鍵をタップ→先生（または部活の生徒の名前と顧問）をタップ→記録（時刻つき）。返す：もう一度鍵をタップ。ボード：グループごとに鍵が並び、貸出",
+  "id": "/kagi-kashidashi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
